@@ -1,2 +1,2 @@
-# billy-updates
-Billy app updates - version.json and APK releases only
+# Billy updates
+Sirf version.json hai, app ka source code nahi.

@@ -1,6 +1,6 @@
 {
-  "version": "1.1.0",
-  "versionCode": 2,
-  "apkUrl": "https://expo.dev/artifacts/eas/m90LJswA4Bhk8sQaYlamoJeBTNxMQcV9S9nZSPiYPPY.apk",
-  "notes": "Billy v1.1: splash billi animation, live billi character, 19 bill templates, premium glass UI, Retail/Invoice farak, customer details, language fix, back fix, Delete/Archive, app ke andar update system."
+  "version": "1.2.0",
+  "versionCode": 3,
+  "apkUrl": "https://expo.dev/artifacts/eas/RU6R1v0ilt4Pqa_eI-66bKnU_YC_ymklVMpwzFDT7UQ.apk",
+  "notes": "Billy v1.2: full English app, Google sign in, bill customer name/number save fix, barcode page alignment fix."
 }
